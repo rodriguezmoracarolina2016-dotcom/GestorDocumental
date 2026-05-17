@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//g/Mi unidad/Desarrollos/gestor documental/proyecto/**)",
+      "Bash(mkdir -p \"g:/Mi unidad/Desarrollos/gestor documental/proyecto/frontend_diseño/templates/documentos\")",
+      "Bash(mkdir -p \"g:/Mi unidad/Desarrollos/gestor documental/proyecto/frontend_diseño/templates/usuarios\")"
+    ],
+    "additionalDirectories": [
+      "g:\\Mi unidad\\Desarrollos\\gestor documental\\proyecto\\frontend_diseño\\templates"
+    ]
+  }
+}
